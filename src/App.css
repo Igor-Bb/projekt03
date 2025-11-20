@@ -1,0 +1,168 @@
+/*
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f2f2f2;display:flex;flex-direction:column;align-items:center}
+header{width:90%;max-width:800px;display:flex;justify-content:space-between;align-items:center;margin:1rem 0}
+main{width:90%;max-width:800px;display:flex;gap:1.5rem}
+section{flex:1;background:#fff;border-radius:8px;padding:1rem;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.board{min-height:300px;display:flex;flex-direction:gap-wrap;flex-wrap:wrap;gap:.75rem;padding:.5rem 0}
+.note{width:160px;height:120px;border-radius:6px;padding:.5rem;display:flex;flex-direction:column;justify-content:space-between;color:#fff;cursor:move;transition:opacity .2s}
+.green{background:#4caf50}.red{background:#f44336}.blue{background:#2196f3}
+button{cursor:pointer;border:none;padding:4px 6px;border-radius:4px;background:#ffffffaa;font-weight:bold}
+.move{margin-right:auto}.colour{margin:0 4px}.delete{background:#ffffffaa;color:#d32f2f}
+.dragging{opacity:.4}
+.btn-plus {
+    background-color: green;
+}
+.btn-minus {
+    background-color: red;
+}
+.btn { padding: 8px 16px; border: none; border-radius: 4px; color: #fff; cursor: pointer;}
+.btn-reset {
+    padding: 8px;
+    border: none;
+    color: #fff;
+    background-color: dimgrey;
+    margin: 10px;
+}
+    */
+
+    .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  grid-template-rows: repeat(5, 60px);
+  border: 3px solid #333;
+  margin: 10px 0;
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  border: 1px solid #333;
+  width: 60px;
+  height: 60px;
+}
+
+.light {
+  background-color: #f0d9b5;
+}
+
+.dark {
+  background-color: #b58863;
+}
+
+.controls button {
+  margin: 4px;
+  padding: 6px 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.info {
+  margin-top: 10px;
+  width: 220px;
+}
+
+.history {
+  text-align: left;
+  font-size: 14px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+ table {
+  font-size: 40px;
+  border: 5px solid black;
+  text-align: center;
+  color: white;
+      border-collapse: collapse;
+      width: 300px;
+      height: 300px;
+    }
+
+    td {
+      border: 1px solid black;
+      width: 20%;
+      height: 20%;
+    }
+
+    tr:nth-child(odd) td:nth-child(odd),
+    tr:nth-child(even) td:nth-child(even) {
+      background-color: black;
+    }
+
+    tr:nth-child(odd) td:nth-child(even),
+    tr:nth-child(even) td:nth-child(odd) {
+      background-color: rgb(241, 167, 106);
+    }
+
+    .main {
+      margin:0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center; 
+    }
+    .btn {
+      justify-content: center;
+      color: white;
+      background-color: #333;
+      border: none;
+      border-radius: 5px;
+      margin: 4px;
+      padding: 6px 12px;
+      font-size: 16px;
+      cursor: pointer;
+      min-width: 80px;
+      min-height: 40px;
+    }
+    .btn:hover {
+      background-color: #4e4e4e;
+      transition: ease-in-out 0.1s;
+    }
+

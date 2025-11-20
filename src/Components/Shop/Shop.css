@@ -1,0 +1,7 @@
+.bought {
+    text-decoration: line-through;
+    color: gray;
+}
+.full {
+    color: green;
+}
